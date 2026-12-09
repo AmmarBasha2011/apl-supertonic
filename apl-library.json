@@ -1,20 +1,20 @@
 {
-  "name": "supertonic",
-  "package": "supertonic",
-  "version": "1.0.0",
-  "title": "مكتبة supertonic — مكتبة supertonic للغة APL للغة APL",
-  "description": "مكتبة supertonic للغة APL. كلمات عربية للغة APL تلف حزمة supertonic.",
-  "entry": "supertonic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "supertonic"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "supertonic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-supertonic"
+ "name": "supertonic",
+ "package": "supertonic",
+ "version": "1.0.0",
+ "title": "مكتبة supertonic للغة APL",
+ "description": "مكتبة supertonic للغة APL. كلمات عربية للغة APL تلف حزمة supertonic.",
+ "entry": "supertonic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "supertonic"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "supertonic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-supertonic"
 }
