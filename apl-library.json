@@ -3,7 +3,7 @@
  "package": "supertonic",
  "version": "1.0.0",
  "title": "مكتبة supertonic للغة APL",
- "description": "مكتبة supertonic للغة APL. كلمات عربية للغة APL تلف حزمة supertonic.",
+ "description": "تحويل النص إلى كلام عبر ONNX بأسماء عربية: النماذج والأصوات.",
  "entry": "supertonic_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
